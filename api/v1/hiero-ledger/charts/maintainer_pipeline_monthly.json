@@ -1,0 +1,163 @@
+{
+ "note": "Each bar is a calendar month, counting the distinct people active that month \u2014 once each, under the highest governance role they hold in any repo (general \u2192 triage \u2192 committer \u2192 maintainer). Counts are strictly per-month (not a trailing window), so the current month is month-to-date. Only the most recent 12 months are charted \u2014 the '1 year' span; full history stays in the CSV.",
+ "schema_version": 1,
+ "id": "maintainer_pipeline_monthly",
+ "kind": "timeseries",
+ "org": "hiero-ledger",
+ "source": "maintainer_pipeline_monthly.csv",
+ "metric": "active_contributors_by_role",
+ "unit": "Unique active contributors",
+ "population": "Each person is counted once per bucket under their highest governance role in the repositories where they were active, evaluated at period close or run time for an open period. Bots are excluded. Counts across periods must not be added to obtain unique people.",
+ "dimensions": [
+  "period",
+  "series"
+ ],
+ "mark": "bar",
+ "stacked": true,
+ "normalize": false,
+ "orientation": "vertical",
+ "value_format": "integer",
+ "rank": false,
+ "top_n": null,
+ "reference": null,
+ "value_max": null,
+ "group": null,
+ "frequency": "month",
+ "timezone": "UTC",
+ "comparison": {
+  "current": "2026-11",
+  "previous": "2026-10"
+ },
+ "category": {
+  "key": "bucket",
+  "label": "Period (UTC)"
+ },
+ "window": {
+  "kind": "calendar",
+  "first": "2026-01",
+  "last": "2026-12"
+ },
+ "series": [
+  {
+   "key": "general_user",
+   "label": "General contributors",
+   "color": "var(--chart-general)"
+  },
+  {
+   "key": "triage",
+   "label": "Triage",
+   "color": "var(--chart-triage)"
+  },
+  {
+   "key": "committer",
+   "label": "Committers",
+   "color": "var(--chart-committer)"
+  },
+  {
+   "key": "maintainer",
+   "label": "Maintainers",
+   "color": "var(--chart-maintainer)"
+  }
+ ],
+ "details": [],
+ "rows": [
+  {
+   "bucket": "2026-01",
+   "general_user": 83,
+   "triage": 16,
+   "committer": 47,
+   "maintainer": 55,
+   "partial": false
+  },
+  {
+   "bucket": "2026-02",
+   "general_user": 87,
+   "triage": 14,
+   "committer": 49,
+   "maintainer": 58,
+   "partial": false
+  },
+  {
+   "bucket": "2026-03",
+   "general_user": 84,
+   "triage": 15,
+   "committer": 55,
+   "maintainer": 56,
+   "partial": false
+  },
+  {
+   "bucket": "2026-04",
+   "general_user": 114,
+   "triage": 12,
+   "committer": 48,
+   "maintainer": 54,
+   "partial": false
+  },
+  {
+   "bucket": "2026-05",
+   "general_user": 111,
+   "triage": 10,
+   "committer": 51,
+   "maintainer": 56,
+   "partial": false
+  },
+  {
+   "bucket": "2026-06",
+   "general_user": 46,
+   "triage": 4,
+   "committer": 41,
+   "maintainer": 53,
+   "partial": false
+  },
+  {
+   "bucket": "2026-07",
+   "general_user": 47,
+   "triage": 6,
+   "committer": 50,
+   "maintainer": 54,
+   "partial": false
+  },
+  {
+   "bucket": "2026-08",
+   "general_user": 52,
+   "triage": 4,
+   "committer": 40,
+   "maintainer": 51,
+   "partial": false
+  },
+  {
+   "bucket": "2026-09",
+   "general_user": 52,
+   "triage": 2,
+   "committer": 43,
+   "maintainer": 58,
+   "partial": false
+  },
+  {
+   "bucket": "2026-10",
+   "general_user": 62,
+   "triage": 2,
+   "committer": 37,
+   "maintainer": 54,
+   "partial": false
+  },
+  {
+   "bucket": "2026-11",
+   "general_user": 64,
+   "triage": 3,
+   "committer": 38,
+   "maintainer": 47,
+   "partial": false
+  },
+  {
+   "bucket": "2026-12",
+   "general_user": 52,
+   "triage": 4,
+   "committer": 36,
+   "maintainer": 45,
+   "partial": true
+  }
+ ],
+ "generated_at": "2026-12-24T07:52:10.391494+00:00",
+ "stale": false
+}

@@ -1,0 +1,121 @@
+{
+ "id": "prwaits",
+ "title": "PR responsiveness (organisation)",
+ "description": "Merged PRs only, grouped by merge date (UTC). Waits use elapsed hours, including weekends. Known bot authors, bot reviewers and self-reviews are excluded; automated merges of human-authored PRs count. PRs with incomplete lifecycle evidence do not contribute to waits. The first-review statistics use only PRs with a qualifying submitted review; a blank is not a zero wait. The 90th percentile requires 10 observations for its own metric. Open and abandoned PRs are excluded, so these results may understate contributor wait times.",
+ "source": "pr_responsiveness.csv",
+ "columns": [
+  {
+   "key": "merged_prs",
+   "label": "Observed merged PRs",
+   "format": "number",
+   "description": "Distinct PRs with recorded merge evidence; known bot authors are excluded."
+  },
+  {
+   "key": "eligible_prs",
+   "label": "Eligible PRs",
+   "format": "number",
+   "description": "Merged PRs with a human author and reliable creation and merge timestamps."
+  },
+  {
+   "key": "incomplete_prs",
+   "label": "Incomplete PRs",
+   "format": "number",
+   "description": "Observed merged PRs excluded from timing because lifecycle evidence is missing or conflicting."
+  },
+  {
+   "key": "reviewed_prs",
+   "label": "Reviewed PRs",
+   "format": "number",
+   "description": "Eligible PRs with a submitted non-author, non-bot review observed before or at merge."
+  },
+  {
+   "key": "reviewed_share",
+   "label": "Reviewed share",
+   "format": "percent",
+   "description": "Reviewed PRs divided by eligible PRs; blank if none are eligible."
+  },
+  {
+   "key": "median_hours_to_first_review",
+   "label": "Median time to first review (hours)",
+   "format": "number",
+   "description": "Median elapsed hours from creation to first qualifying review, among reviewed PRs."
+  },
+  {
+   "key": "p90_hours_to_first_review",
+   "label": "90th percentile time to first review (hours)",
+   "format": "number",
+   "description": "90th percentile elapsed hours to first qualifying review; blank with fewer than 10 reviewed PRs."
+  },
+  {
+   "key": "median_hours_to_merge",
+   "label": "Median time to merge (hours)",
+   "format": "number",
+   "description": "Median elapsed hours between creation and merge, among eligible PRs."
+  },
+  {
+   "key": "p90_hours_to_merge",
+   "label": "90th percentile time to merge (hours)",
+   "format": "number",
+   "description": "90th percentile elapsed hours to merge; blank with fewer than 10 eligible PRs."
+  }
+ ],
+ "rows": [
+  {
+   "merged_prs": 32461,
+   "eligible_prs": 32448,
+   "incomplete_prs": 13,
+   "reviewed_prs": 31333,
+   "reviewed_share": 96.6,
+   "median_hours_to_first_review": 3.9,
+   "p90_hours_to_first_review": 118.2,
+   "median_hours_to_merge": 23.0,
+   "p90_hours_to_merge": 293.4
+  }
+ ],
+ "row_count": 1,
+ "generated_at": "2026-12-24T09:18:15.002305+00:00",
+ "stale": false,
+ "periods": {
+  "7d": [
+   {
+    "merged_prs": 135,
+    "eligible_prs": 135,
+    "incomplete_prs": 0,
+    "reviewed_prs": 128,
+    "reviewed_share": 94.8,
+    "median_hours_to_first_review": 9.3,
+    "p90_hours_to_first_review": 127.0,
+    "median_hours_to_merge": 28.2,
+    "p90_hours_to_merge": 568.8
+   }
+  ],
+  "30d": [
+   {
+    "merged_prs": 591,
+    "eligible_prs": 591,
+    "incomplete_prs": 0,
+    "reviewed_prs": 579,
+    "reviewed_share": 98.0,
+    "median_hours_to_first_review": 7.0,
+    "p90_hours_to_first_review": 123.9,
+    "median_hours_to_merge": 31.3,
+    "p90_hours_to_merge": 411.7
+   }
+  ],
+  "365d": [
+   {
+    "merged_prs": 9185,
+    "eligible_prs": 9185,
+    "incomplete_prs": 0,
+    "reviewed_prs": 9076,
+    "reviewed_share": 98.8,
+    "median_hours_to_first_review": 6.0,
+    "p90_hours_to_first_review": 137.2,
+    "median_hours_to_merge": 28.2,
+    "p90_hours_to_merge": 337.3
+   }
+  ]
+ },
+ "group": "PR review responsiveness",
+ "macro": "Contributors"
+}
