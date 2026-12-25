@@ -39,8 +39,8 @@
   }
  ],
  "categories": [
-  "hiero-mirror-node",
   "hiero-block-node",
+  "hiero-mirror-node",
   "solo",
   "hiero-cryptography",
   "hiero-consensus-node",
@@ -69,21 +69,9 @@
  "window": {
   "kind": "trailing",
   "days": 548,
-  "end": "2026-12-24T09:19:29.899945+00:00"
+  "end": "2026-12-25T08:16:33.740130+00:00"
  },
  "rows": [
-  {
-   "repo": "hiero-mirror-node",
-   "time": "2025-06-24T21:43:36Z",
-   "tag_name": "v0.133.0-rc1",
-   "type": "prerelease"
-  },
-  {
-   "repo": "solo-charts",
-   "time": "2025-06-25T04:45:11Z",
-   "tag_name": "v0.54.3",
-   "type": "release"
-  },
   {
    "repo": "hiero-sdk-go",
    "time": "2025-06-25T11:05:32Z",
@@ -5119,6 +5107,6 @@
    "type": "release"
   }
  ],
- "generated_at": "2026-12-24T09:19:29.899945+00:00",
+ "generated_at": "2026-12-25T08:16:33.740130+00:00",
  "stale": false
 }

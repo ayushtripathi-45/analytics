@@ -73,46 +73,46 @@
   }
  ],
  "row_count": 1,
- "generated_at": "2026-12-24T09:18:15.002305+00:00",
+ "generated_at": "2026-12-25T08:15:20.515006+00:00",
  "stale": false,
  "periods": {
   "7d": [
    {
-    "merged_prs": 135,
-    "eligible_prs": 135,
+    "merged_prs": 85,
+    "eligible_prs": 85,
     "incomplete_prs": 0,
-    "reviewed_prs": 128,
-    "reviewed_share": 94.8,
-    "median_hours_to_first_review": 9.3,
-    "p90_hours_to_first_review": 127.0,
-    "median_hours_to_merge": 28.2,
-    "p90_hours_to_merge": 568.8
+    "reviewed_prs": 78,
+    "reviewed_share": 91.8,
+    "median_hours_to_first_review": 12.7,
+    "p90_hours_to_first_review": 147.9,
+    "median_hours_to_merge": 45.1,
+    "p90_hours_to_merge": 665.5
    }
   ],
   "30d": [
    {
-    "merged_prs": 591,
-    "eligible_prs": 591,
+    "merged_prs": 556,
+    "eligible_prs": 556,
     "incomplete_prs": 0,
-    "reviewed_prs": 579,
-    "reviewed_share": 98.0,
-    "median_hours_to_first_review": 7.0,
-    "p90_hours_to_first_review": 123.9,
-    "median_hours_to_merge": 31.3,
-    "p90_hours_to_merge": 411.7
+    "reviewed_prs": 546,
+    "reviewed_share": 98.2,
+    "median_hours_to_first_review": 6.9,
+    "p90_hours_to_first_review": 126.3,
+    "median_hours_to_merge": 31.9,
+    "p90_hours_to_merge": 421.3
    }
   ],
   "365d": [
    {
-    "merged_prs": 9185,
-    "eligible_prs": 9185,
+    "merged_prs": 9178,
+    "eligible_prs": 9178,
     "incomplete_prs": 0,
-    "reviewed_prs": 9076,
+    "reviewed_prs": 9069,
     "reviewed_share": 98.8,
     "median_hours_to_first_review": 6.0,
     "p90_hours_to_first_review": 137.2,
     "median_hours_to_merge": 28.2,
-    "p90_hours_to_merge": 337.3
+    "p90_hours_to_merge": 337.2
    }
   ]
  },

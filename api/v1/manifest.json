@@ -424,7 +424,7 @@
  "issues_url": "https://github.com/hiero-hackers/analytics/issues",
  "wip": true,
  "version": "v1",
- "generated_at": "2026-12-24T09:24:06.079824+00:00",
+ "generated_at": "2026-12-25T08:18:38.251950+00:00",
  "provenance": {
   "git_sha": "a90794f",
   "data_as_of": "2026-12-24T03:11:43+00:00"
@@ -1242,7 +1242,7 @@
      "download": {
       "name": "hip_adoption_funnel.csv",
       "path": "hiero-ledger/hip_adoption_funnel.csv",
-      "generated_at": "2026-12-24T09:21:25.489595+00:00"
+      "generated_at": "2026-12-25T08:17:21.326131+00:00"
      }
     },
     {
@@ -1318,7 +1318,7 @@
      "download": {
       "name": "hip_repo_engagement.csv",
       "path": "hiero-ledger/hip_repo_engagement.csv",
-      "generated_at": "2026-12-24T09:21:25.486019+00:00"
+      "generated_at": "2026-12-25T08:17:21.322508+00:00"
      }
     },
     {
@@ -1667,7 +1667,7 @@
      },
      {
       "label": "completed a GFI %",
-      "value": "22%",
+      "value": "23%",
       "note": "The share of contributors who have merged a PR closing an onboarding (good-first-issue) ticket \u2014 the clearest signal that onboarding paths actually convert.",
       "methodology": [
        "Find merged PRs that closed an issue labelled as onboarding-friendly.",
@@ -2336,7 +2336,7 @@
      },
      {
       "label": "active last month %",
-      "value": "29%",
+      "value": "30%",
       "note": "The share of all-time contributors who did something in the last 30 days \u2014 a staleness check on the contributor base, not a measure of output.",
       "methodology": [
        "Take the 30-day activity table, which lists exactly the contributors active in that window.",
@@ -2381,7 +2381,7 @@
      },
      {
       "label": "completed a GFI %",
-      "value": "36%",
+      "value": "39%",
       "note": "The share of contributors who have merged a PR closing an onboarding (good-first-issue) ticket \u2014 the clearest signal that onboarding paths actually convert.",
       "methodology": [
        "Find merged PRs that closed an issue labelled as onboarding-friendly.",
@@ -3330,7 +3330,7 @@
      },
      {
       "label": "active last month %",
-      "value": "47%",
+      "value": "41%",
       "note": "The share of all-time contributors who did something in the last 30 days \u2014 a staleness check on the contributor base, not a measure of output.",
       "methodology": [
        "Take the 30-day activity table, which lists exactly the contributors active in that window.",

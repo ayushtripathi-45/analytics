@@ -66,15 +66,15 @@
  "rows": [
   {
    "repo": "hiero-hackers/analytics",
-   "merged_prs": 153,
-   "eligible_prs": 153,
+   "merged_prs": 155,
+   "eligible_prs": 155,
    "incomplete_prs": 0,
-   "reviewed_prs": 152,
-   "reviewed_share": 99.3,
+   "reviewed_prs": 154,
+   "reviewed_share": 99.4,
    "median_hours_to_first_review": 4.8,
-   "p90_hours_to_first_review": 83.0,
-   "median_hours_to_merge": 13.8,
-   "p90_hours_to_merge": 318.1
+   "p90_hours_to_first_review": 82.6,
+   "median_hours_to_merge": 14.0,
+   "p90_hours_to_merge": 324.0
   },
   {
    "repo": "hiero-hackers/governance",
@@ -246,35 +246,35 @@
   }
  ],
  "row_count": 15,
- "generated_at": "2026-12-24T09:23:20.894242+00:00",
+ "generated_at": "2026-12-25T08:17:55.766182+00:00",
  "stale": false,
  "periods": {
   "7d": [
    {
     "repo": "hiero-hackers/analytics",
-    "merged_prs": 6,
-    "eligible_prs": 6,
+    "merged_prs": 8,
+    "eligible_prs": 8,
     "incomplete_prs": 0,
-    "reviewed_prs": 6,
+    "reviewed_prs": 8,
     "reviewed_share": 100.0,
     "median_hours_to_first_review": 0.6,
     "p90_hours_to_first_review": null,
-    "median_hours_to_merge": 4.2,
+    "median_hours_to_merge": 8.7,
     "p90_hours_to_merge": null
    }
   ],
   "30d": [
    {
     "repo": "hiero-hackers/analytics",
-    "merged_prs": 12,
-    "eligible_prs": 12,
+    "merged_prs": 14,
+    "eligible_prs": 14,
     "incomplete_prs": 0,
-    "reviewed_prs": 12,
+    "reviewed_prs": 14,
     "reviewed_share": 100.0,
-    "median_hours_to_first_review": 8.6,
-    "p90_hours_to_first_review": 28.6,
-    "median_hours_to_merge": 16.6,
-    "p90_hours_to_merge": 198.6
+    "median_hours_to_first_review": 7.3,
+    "p90_hours_to_first_review": 27.3,
+    "median_hours_to_merge": 23.0,
+    "p90_hours_to_merge": 300.2
    },
    {
     "repo": "hiero-hackers/hiero-enterprise-js",
@@ -304,15 +304,15 @@
   "365d": [
    {
     "repo": "hiero-hackers/analytics",
-    "merged_prs": 153,
-    "eligible_prs": 153,
+    "merged_prs": 155,
+    "eligible_prs": 155,
     "incomplete_prs": 0,
-    "reviewed_prs": 152,
-    "reviewed_share": 99.3,
+    "reviewed_prs": 154,
+    "reviewed_share": 99.4,
     "median_hours_to_first_review": 4.8,
-    "p90_hours_to_first_review": 83.0,
-    "median_hours_to_merge": 13.8,
-    "p90_hours_to_merge": 318.1
+    "p90_hours_to_first_review": 82.6,
+    "median_hours_to_merge": 14.0,
+    "p90_hours_to_merge": 324.0
    },
    {
     "repo": "hiero-hackers/governance",
